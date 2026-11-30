@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#07383d"><link rel="manifest" href="./manifest.webmanifest"><title>YAZN AI CYBER OFFLINE</title>
+<style>
+:root{--panel:#102d33;--mint:#48e4d2;--muted:#b3cbcc;--line:#28535b}
+*{box-sizing:border-box}body{margin:0;background:linear-gradient(150deg,#07505a,#071b20 60%);color:#efffff;font-family:system-ui,sans-serif}
+header{padding:24px 18px;border-bottom:1px solid #27616a}h1{font-size:23px;color:var(--mint);margin:0}
+header p{color:var(--muted);font-size:13px}.wrap{max-width:800px;margin:auto;padding:16px}
+.notice{background:#342f1b;border:1px solid #806b2a;color:#ffedb0;padding:12px;border-radius:12px;line-height:1.7;font-size:13px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:15px}
+button{background:var(--panel);border:1px solid var(--line);color:white;border-radius:13px;padding:14px;text-align:right;font:inherit;min-height:65px}
+button b{display:block;color:var(--mint);margin-bottom:4px}button span{font-size:12px;color:var(--muted)}
+section{display:none;background:var(--panel);padding:15px;border-radius:13px;margin-top:13px;line-height:1.85}
+section.active{display:block}h2{font-size:18px;color:var(--mint);margin-top:0}.item{border-top:1px solid var(--line);padding:10px 0}
+code{display:block;direction:ltr;text-align:left;background:#061619;padding:8px;border-radius:8px;color:#9cf3e8;overflow-wrap:anywhere}
+input,select{width:100%;padding:11px;border-radius:8px;border:1px solid #39636a;background:#071b20;color:white;font:inherit}
+small,.muted{color:var(--muted)}.tag{display:inline-block;border:1px solid #397078;border-radius:20px;padding:2px 8px;color:var(--mint);font-size:11px;margin:2px}
+footer{text-align:center;color:var(--muted);font-size:11px;padding:20px}
+</style></head><body>
+<header><h1>YAZN AI CYBER OFFLINE</h1><p>أكاديمية الأمن السيبراني باللغة العربية — إصدار 1.1</p></header>
+<div class="wrap">
+<div class="notice"><b>نسخة تعليمية محلية</b><br>الأكاديمية والسيناريوهات والبحث وحفظ التقدم تعمل دون اتصال. تنبيه: هذه النسخة لا تحتوي على نموذج ذكاء اصطناعي توليدي محلي، ولا تشغّل أدوات Kali أو تفحص الشبكات فعلياً. استخدم التدريب على أنظمة تملكها أو لديك تصريح صريح لاختبارها.</div>
+<div class="grid">
+<button onclick="show('learn')"><b>الأكاديمية</b><span>مسار تعلم من الصفر</span></button>
+<button onclick="show('tools')"><b>موسوعة الأدوات</b><span>شرح الأدوات والمفاهيم</span></button>
+<button onclick="show('lab')"><b>المختبر الآمن</b><span>تدريبات افتراضية</span></button>
+<button onclick="show('scenario')"><b>السيناريوهات</b><span>اتخذ قرارات كمحلل أمني</span></button>
+<button onclick="show('blue')"><b>الدفاع والاستجابة</b><span>التحليل ومعالجة الحوادث</span></button>
+<button onclick="show('ask')"><b>اسأل المكتبة</b><span>بحث محلي دون إنترنت</span></button>
+<button onclick="show('report')"><b>التقارير</b><span>قالب تقرير حادثة</span></button>
+<button onclick="show('progress')"><b>تقدمي</b><span>حفظ إنجاز الدروس</span></button>
+</div>
+
+<section id="learn" class="active"><h2>الأكاديمية</h2>
+<div class="item"><b>الوحدة 1: أساسيات الحاسوب</b><br>المعالج ينفذ التعليمات. RAM ذاكرة مؤقتة أثناء التشغيل. التخزين يحتفظ بالملفات. نظام التشغيل يدير الموارد والبرامج والعمليات.</div>
+<div class="item"><b>الوحدة 2: الشبكات</b><br>IP يعرّف واجهة جهاز على شبكة. المنفذ يحدد خدمة. TCP يوفر نقلاً موثوقاً، وUDP نقلًا أخف. DNS يترجم أسماء النطاقات إلى عناوين IP.</div>
+<div class="item"><b>الوحدة 3: لينكس</b><br>تعلم نظام الملفات والمستخدمين والمجموعات والصلاحيات وإدارة العمليات والحزم. افهم أثر الأمر قبل تنفيذه.</div>
+<div class="item"><b>الوحدة 4: Python</b><br>تعلم المتغيرات والشروط والحلقات والدوال وقراءة الملفات وتحليل سجلات تجريبية.</div>
+<div class="item"><b>الوحدة 5: أمن الويب</b><br>افهم HTTP والجلسات والكوكيز والمصادقة والتحقق من المدخلات، وتدرب على تطبيقات محلية مصممة للتدريب.</div>
+<div class="item"><b>الوحدة 6: الاستجابة للحوادث</b><br>الاكتشاف، حفظ الأدلة، الاحتواء، التحليل، التعافي، وكتابة التقرير.</div>
+<button onclick="done('الوحدات التأسيسية')">إكمال الوحدة التأسيسية</button></section>
+
+<section id="tools"><h2>موسوعة الأدوات والمفاهيم</h2>
+<div class="item"><b>Nmap — استكشاف الشبكات</b><br>يعرض الأجهزة والخدمات في نطاق مصرح به. في هذه النسخة لا يتم تشغيل الأداة.<code>nmap -h</code><small>يعرض صفحة المساعدة فقط ولا يفحص هدفاً.</small></div>
+<div class="item"><b>Wireshark — تحليل الحزم</b><br>يساعد على قراءة الحزم وفهم البروتوكولات والاتصالات التي تملك صلاحية مراقبتها.</div>
+<div class="item"><b>Burp Suite — اختبار تطبيقات الويب</b><br>يساعد على تحليل طلبات واستجابات HTTP في تطبيقك أو مختبر مصرح به.</div>
+<div class="item"><b>OWASP ZAP — اختبار أمان الويب</b><br>أداة مفتوحة المصدر لفحص تطبيقات الويب ضمن نطاق مصرح به.</div>
+<div class="item"><b>Linux permissions — صلاحيات لينكس</b><br>تحدد من يستطيع قراءة الملف أو تعديله أو تشغيله. مبدأ أقل صلاحية يقلل المخاطر.</div>
+<div class="item"><b>تنبيه Android</b><br>شرح الأداة لا يعني أنها تعمل على الهاتف. بعض الأدوات تحتاج Linux أو root أو محول Wi‑Fi خاصاً؛ لا يمكن ضمان توافقها مع Vivo Y22.</div></section>
+
+<section id="lab"><h2>المختبر الآمن</h2>
+<div class="item"><b>تمرين 1: قراءة عنوان IPv4</b><br>العنوان <bdi>192.0.2.10</bdi> من نطاق توثيقي مخصص للأمثلة. يتكون IPv4 من أربع خانات، قيمة كل خانة من 0 إلى 255.<br><button onclick="document.getElementById('lab1').textContent='هذا عنوان توثيقي TEST-NET للأمثلة وليس هدفاً لفحص حقيقي.'">اعرض التفسير</button><p id="lab1" class="muted"></p></div>
+<div class="item"><b>تمرين 2: TCP أم UDP؟</b><br><select id="proto"><option value="">اختر وصف TCP الصحيح</option><option value="a">نقل موثوق مع ترتيب البيانات</option><option value="b">لا يؤكد وصول البيانات</option></select><button onclick="document.getElementById('protoResult').textContent=document.getElementById('proto').value==='a'?'صحيح: TCP يوفر نقلاً موثوقاً وترتيباً للبيانات.':'حاول مجدداً: TCP يوفر نقلاً موثوقاً.'">تحقق</button><p id="protoResult" class="muted"></p></div>
+</section>
+
+<section id="scenario"><h2>سيناريو تفاعلي: تنبيه دخول غير معتاد</h2>
+<p>أنت محلل في مركز عمليات أمنية. وصل تنبيه عن عدة محاولات دخول فاشلة إلى حساب موظف. ما أول خطوة مناسبة؟</p>
+<select id="choice"><option value="">اختر قرارك</option><option value="a">حذف سجلات الدخول حتى لا تمتلئ المساحة</option><option value="b">التحقق من التنبيه وحفظ السجلات وتحديد الوقت والحساب المتأثر</option><option value="c">إيقاف جميع خوادم الشركة فوراً</option></select>
+<button onclick="scenarioResult()">اعرض نتيجة القرار</button>
+<div id="scenarioResult" class="item muted">ستظهر هنا نتيجة قرارك وسببها.</div>
+<button onclick="done('سيناريو التنبيه الأمني')">حفظ السيناريو كمكتمل</button></section>
+
+<section id="blue"><h2>الدفاع والاستجابة للحوادث</h2>
+<div class="item"><b>1 — الاكتشاف</b><br>دوّن وقت التنبيه، الجهاز أو الحساب المتأثر، مصدر التنبيه، وشدة الأثر.</div>
+<div class="item"><b>2 — حفظ الأدلة</b><br>لا تحذف السجلات أو الملفات المشبوهة عشوائياً. وثّق من جمع الأدلة ومتى جُمعت.</div>
+<div class="item"><b>3 — الاحتواء</b><br>اعزل النظام المتأثر وفق سياسة المؤسسة، مع الحفاظ على الأدلة واستمرارية العمل.</div>
+<div class="item"><b>4 — التحليل</b><br>راجع سجلات الدخول والعمليات والاتصالات وابحث عن مؤشرات مترابطة زمنياً.</div>
+<div class="item"><b>5 — التعافي والتقرير</b><br>عالج السبب، حدّث الأنظمة، راقب عودة النشاط، ثم وثّق الأثر والإجراءات والدروس المستفادة.</div></section>
+
+<section id="ask"><h2>اسأل المكتبة المحلية</h2><p>ابحث عن مصطلح في قاعدة المعرفة المضمنة. هذه ميزة بحث نصي وليست نموذج ذكاء اصطناعي توليدي.</p>
+<input id="query" placeholder="مثال: DNS أو TCP أو الاستجابة للحوادث" oninput="search()"><div id="answer" class="item muted">اكتب كلمة للبحث.</div></section>
+
+<section id="report"><h2>قالب تقرير حادثة</h2>
+<p>استخدم القالب للتوثيق. لا يحتوي على بيانات حقيقية حتى تملأها بنفسك.</p>
+<label>عنوان الحادثة</label><input id="rTitle" placeholder="مثال: محاولات دخول غير معتادة">
+<label>وقت الاكتشاف</label><input id="rTime" placeholder="التاريخ والوقت">
+<label>الأنظمة المتأثرة</label><input id="rSystems" placeholder="الحساب أو الجهاز المتأثر">
+<label>الإجراءات والنتائج</label><input id="rActions" placeholder="ما الذي تحققتم منه؟">
+<button onclick="makeReport()">إنشاء نص التقرير</button>
+<textarea id="reportOut" rows="7" style="width:100%;margin-top:10px;background:#061619;color:white;border:1px solid #39636a;border-radius:8px;padding:10px"></textarea>
+<button onclick="copyReport()">نسخ التقرير</button></section>
+
+<section id="progress"><h2>تقدمك</h2><p id="count">الدروس المكتملة: 0</p><button onclick="localStorage.removeItem('yaznDone');progress()">مسح سجل التقدم</button></section>
+</div><footer>YAZN AI CYBER OFFLINE — الإصدار 1.1</footer>
+
+<script>
+const db=[
+['dns','DNS نظام أسماء النطاقات؛ يترجم اسم النطاق إلى عنوان IP.'],
+['ip','IP عنوان يعرّف واجهة جهاز على شبكة. IPv4 يتكون من أربع خانات.'],
+['tcp','TCP بروتوكول نقل موثوق يرتب البيانات ويتحقق من وصولها.'],
+['udp','UDP بروتوكول نقل خفيف لا يضمن تسليم الحزم أو ترتيبها.'],
+['http','HTTP بروتوكول طلب واستجابة للويب، وHTTPS يحمي الاتصال باستخدام TLS.'],
+['nmap','Nmap أداة لاستكشاف الأجهزة والخدمات في الشبكات المصرح بها.'],
+['wireshark','Wireshark محلل لحزم الشبكة يساعد على فهم الاتصالات والبروتوكولات.'],
+['burp','Burp Suite مجموعة أدوات لاختبار تطبيقات الويب المصرح بها.'],
+['zap','OWASP ZAP أداة مفتوحة المصدر لاختبار أمان تطبيقات الويب.'],
+['incident','الاستجابة للحوادث تشمل الاكتشاف وحفظ الأدلة والاحتواء والتحليل والتعافي والتقرير.'],
+['python','Python لغة برمجة مناسبة للأتمتة وتحليل الملفات والسجلات.'],
+['linux','Linux نظام تشغيل واسع الاستخدام في الخوادم والأمن السيبراني.'],
+['ram','RAM ذاكرة مؤقتة تحفظ البيانات أثناء تشغيل البرامج وتفقد محتواها عند إيقاف الطاقة.']
+];
+function show(id){document.querySelectorAll('section').forEach(s=>s.classList.remove('active'));document.getElementById(id).classList.add('active')}
+function done(x){let a=JSON.parse(localStorage.getItem('yaznDone')||'[]');if(!a.includes(x))a.push(x);localStorage.setItem('yaznDone',JSON.stringify(a));progress()}
+function progress(){let a=JSON.parse(localStorage.getItem('yaznDone')||'[]');document.getElementById('count').textContent='العناصر المكتملة: '+a.length}
+function search(){let q=document.getElementById('query').value.trim().toLowerCase();let r=db.filter(x=>x[0].includes(q)||x[1].toLowerCase().includes(q));document.getElementById('answer').textContent=!q?'اكتب كلمة للبحث.':r.length?r.map(x=>x[1]).join(' '):'لا توجد إجابة لهذه الكلمة في المكتبة الحالية.'}
+function scenarioResult(){let c=document.getElementById('choice').value;let t=c==='b'?'قرار صحيح. ابدأ بالتحقق من التنبيه، وحدد الحساب والفترة الزمنية ومصدر المحاولات، واحفظ السجلات قبل اتخاذ إجراء احتواء متناسب.':c==='a'?'قرار خاطئ وخطير: حذف السجلات يزيل أدلة مهمة ويصعّب التحقيق. حافظ على السجلات وسلسلة توثيق الأدلة.':c==='c'?'قرار متسرع: إيقاف كل الخوادم قد يسبب انقطاعاً واسعاً. قيّم نطاق الحادث أولاً واتخذ احتواءً متناسباً وفق الخطة.':'اختر أحد القرارات أولاً.';document.getElementById('scenarioResult').textContent=t}
+function makeReport(){let t='تقرير حادثة أمنية\\nالعنوان: '+document.getElementById('rTitle').value+'\\nوقت الاكتشاف: '+document.getElementById('rTime').value+'\\nالأنظمة المتأثرة: '+document.getElementById('rSystems').value+'\\nالإجراءات والنتائج: '+document.getElementById('rActions').value+'\\n';document.getElementById('reportOut').value=t}
+function copyReport(){let t=document.getElementById('reportOut');t.select();try{document.execCommand('copy')}catch(e){}}
+progress();
+if ('serviceWorker' in navigator && location.protocol.startsWith('http')) {
+  window.addEventListener('load',()=>navigator.serviceWorker.register('./service-worker.js').catch(()=>{}));
+}
+</script></body></html>
